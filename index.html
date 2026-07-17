@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise ❤️</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+
+    <div class="background"></div>
+
+    <!-- Floating Hearts -->
+
+    <div id="hearts"></div>
+
+    <!-- Sparkles -->
+
+    <div id="sparkles"></div>
+
+    <!-- ==========================
+         LANDING PAGE
+    =========================== -->
+
+    <section id="landingPage"
+             class="page active">
+
+        <div class="glass-card">
+
+            <h1 class="title">
+                ❤️ A Secret Surprise ❤️
+            </h1>
+
+            <h2 class="subtitle">
+                For Someone Very Special 💖
+            </h2>
+
+            <p class="description">
+
+                Someone spent a lot of time creating
+                something special...
+
+                <br><br>
+
+                Made with love,
+                only for you.
+
+            </p>
+
+            <p id="statusMessage">
+
+                🔒 Locked Until Your Birthday
+
+            </p>
+
+            <button id="startBtn"
+                    disabled>
+
+                🔒 Locked
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         INTRO SCREEN
+    =========================== -->
+
+    <section id="introPage"
+             class="page">
+
+        <div class="intro-content">
+
+            <div class="intro-heart">
+
+                ❤️
+
+            </div>
+
+            <h1>
+
+                Made With Love
+
+            </h1>
+
+            <p>
+
+                Especially For You
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         LOVE LETTER PAGE
+    =========================== -->
+
+    <section id="letterPage"
+             class="page">
+
+        <div class="glass-card letter-card">
+
+            <h1>
+
+                Dear Meri Jaan ❤️
+
+            </h1>
+
+            <div id="typingText">
+
+            </div>
+
+            <button id="continueBtn">
+
+                Continue ❤️
+
+            </button>
+
+        </div>
+
+    </section>
+        <!-- ==========================
+         GIFT PAGE
+    =========================== -->
+
+    <section id="giftPage"
+             class="page">
+
+        <div class="glass-card gift-card">
+
+            <h1>
+
+                A Little Surprise For You ❤️
+
+            </h1>
+
+            <p>
+
+                Tap the gift to open it... 🎁✨
+
+            </p>
+
+            <div id="giftBox"
+                 class="gift-box">
+
+                <div class="gift-lid"></div>
+
+                <div class="gift-body"></div>
+
+                <div class="gift-ribbon-v"></div>
+
+                <div class="gift-ribbon-h"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         CAKE PAGE
+    =========================== -->
+
+    <section id="cakePage"
+             class="page">
+
+        <div class="glass-card cake-card">
+
+            <h1>
+
+                Make A Wish ❤️
+
+            </h1>
+
+            <p>
+
+                Close your eyes, make a wish,
+                and click the candle.
+
+            </p>
+
+            <div id="cake">
+
+                🎂
+
+            </div>
+
+            <button id="blowBtn">
+
+                🕯️ Blow Out Candle
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         FINAL PAGE
+    =========================== -->
+
+    <section id="finalPage"
+             class="page">
+
+        <div class="glass-card final-card">
+
+            <h1>
+
+                Happy Birthday My Love ❤️
+
+            </h1>
+
+            <p id="finalText">
+
+                Thank you for being the most beautiful part of my life.
+
+                <br><br>
+
+                I hope this little surprise made you smile.
+
+                <br><br>
+
+                I wish you endless happiness,
+                success,
+                and love.
+
+                <br><br>
+
+                May every dream of yours come true.
+
+                <br><br>
+
+                ❤️ I Love You Forever ❤️
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================
+         CONFETTI LIBRARY
+    =========================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    
+    <!-- ==========================
+         MAIN SCRIPT
+    =========================== -->
+
+    <audio id="bgMusic" loop>
+    <source src="music/khat.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
